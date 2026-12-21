@@ -108,5 +108,5 @@ to get detailed information.
 
 ## License
 
-- This project published under [MIT](./LICENSE) License.
+- The Node.js bindings are licensed under [MITNC-1.0](./LICENSE).
 - The `TA-Lib` is published under [LICENSE](./ta-lib/LICENSE.TXT).

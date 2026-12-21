@@ -3,7 +3,7 @@
   "main": "./build/Release/talib_binding.node",
   "types": "./src/talib-binding.generated.d.ts",
   "version": "1.0.2",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "files": [
     "binding.gyp",
     "ta-lib/",
